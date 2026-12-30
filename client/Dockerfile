@@ -1,6 +1,7 @@
 FROM node:22-alpine AS build
 WORKDIR /usr/src/app
 COPY package*.json ./
+RUN npm install --package-lock-only --ignore-scripts
 RUN npm ci
 COPY . .
 ARG VITE_API_URL

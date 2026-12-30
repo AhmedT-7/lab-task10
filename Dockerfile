@@ -3,6 +3,7 @@ FROM node:${NODE_VERSION}-alpine
 ENV NODE_ENV=production
 WORKDIR /usr/src/app
 COPY package*.json ./
+RUN npm install --package-lock-only --ignore-scripts
 RUN npm ci --omit=dev
 USER node
 COPY app.js server.js ./
