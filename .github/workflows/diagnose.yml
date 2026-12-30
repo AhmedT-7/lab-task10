@@ -1,0 +1,16 @@
+name: Runner diagnostics
+on:
+  push:
+    branches: [diagnose-actions-lab10]
+permissions: {}
+jobs:
+  check:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-slim, windows-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 2
+    steps:
+      - name: Check that a hosted runner can start
+        run: echo "Runner started"
