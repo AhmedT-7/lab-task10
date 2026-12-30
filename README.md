@@ -1,5 +1,7 @@
 # Bookcase · CSE343 Lab 10
 
+[Open the React app](https://lab-task10-client-production.up.railway.app) · [API health](https://lab-task10-production.up.railway.app/api/health) · [Books JSON](https://lab-task10-production.up.railway.app/books) · [CI runs](https://github.com/AhmedT-7/lab-task10/actions/workflows/ci.yml)
+
 The Books API from Lab 8 now connects to MongoDB through Mongoose. React uses the same API to list, search, add and remove books. Anyone with the public URL can edit the demonstration collection. Use sample data only.
 
 ## Run all three services
